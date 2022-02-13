@@ -1,0 +1,7 @@
+C:\Users\USER\OneDrive\Escritorio\UPB\4to_Semestre\Sistemas_Computacionales\sc202210u1e1-Gtterhits\sc202210u1e1-Gtterhits.wiki\Sustentacion_alto_nivel\Sustentacion_alto_nivel\bin\Debug\Sustentacion_alto_nivel.exe.config
+C:\Users\USER\OneDrive\Escritorio\UPB\4to_Semestre\Sistemas_Computacionales\sc202210u1e1-Gtterhits\sc202210u1e1-Gtterhits.wiki\Sustentacion_alto_nivel\Sustentacion_alto_nivel\bin\Debug\Sustentacion_alto_nivel.exe
+C:\Users\USER\OneDrive\Escritorio\UPB\4to_Semestre\Sistemas_Computacionales\sc202210u1e1-Gtterhits\sc202210u1e1-Gtterhits.wiki\Sustentacion_alto_nivel\Sustentacion_alto_nivel\bin\Debug\Sustentacion_alto_nivel.pdb
+C:\Users\USER\OneDrive\Escritorio\UPB\4to_Semestre\Sistemas_Computacionales\sc202210u1e1-Gtterhits\sc202210u1e1-Gtterhits.wiki\Sustentacion_alto_nivel\Sustentacion_alto_nivel\obj\Debug\Sustentacion_alto_nivel.csproj.AssemblyReference.cache
+C:\Users\USER\OneDrive\Escritorio\UPB\4to_Semestre\Sistemas_Computacionales\sc202210u1e1-Gtterhits\sc202210u1e1-Gtterhits.wiki\Sustentacion_alto_nivel\Sustentacion_alto_nivel\obj\Debug\Sustentacion_alto_nivel.csproj.CoreCompileInputs.cache
+C:\Users\USER\OneDrive\Escritorio\UPB\4to_Semestre\Sistemas_Computacionales\sc202210u1e1-Gtterhits\sc202210u1e1-Gtterhits.wiki\Sustentacion_alto_nivel\Sustentacion_alto_nivel\obj\Debug\Sustentacion_alto_nivel.exe
+C:\Users\USER\OneDrive\Escritorio\UPB\4to_Semestre\Sistemas_Computacionales\sc202210u1e1-Gtterhits\sc202210u1e1-Gtterhits.wiki\Sustentacion_alto_nivel\Sustentacion_alto_nivel\obj\Debug\Sustentacion_alto_nivel.pdb
