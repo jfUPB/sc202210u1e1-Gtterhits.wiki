@@ -1,1 +1,3 @@
-Welcome to the sc202210u1e1-Gtterhits wiki!
+##Bienvenido a la Sustentacion del parcial
+
+Representacion en lenguaje de alto nivel del programa ensamblador
